@@ -1,24 +1,32 @@
-# Data-Structure-and-Algorithm
-A collection of data structures and algorithms implemented in Python, covering arrays, linked lists, stacks, queues, trees, sorting and searching.
-
-Data-Structures-and-Algorithms/
+Data-Structure-and-Algorithm/
 │
-├── 01_Arrays/
-│   ├── array_traversal.py
-│   ├── array_insertion.py
-│   ├── array_deletion.py
-│   └── array_searching.py
+├── Arrays/
+│   ├── ArrayTraversal.py
+│   ├── ArrayInsertion.py
+│   ├── ArrayDeletion.py
+│   └── ArraySearching.py
 │
-├── 02_Linked_Lists/
+├── Linked Lists/
+│   └── SingleLinkedList.py
 │
-├── 03_Stacks/
+├── Stacks/
+│   └── stack.py
 │
-├── 04_Queues/
+├── Queues/
+│   └── queue.py
 │
-├── 05_Trees/
+├── Trees/
+│   └── BinaryTree.py
 │
-├── 06_Sorting/
+├── Sorting/
+│   ├── BubbleSort.py
+│   ├── SelectionSort.py
+│   ├── InsertionSort.py
+│   └── MergeSort.py
 │
-├── 07_Searching/
+├── Searching/
+│   ├── LinearSearch.py
+│   └── BinarySearch.py
 │
-└── README.md
+├── README.md
+└── .gitignore
