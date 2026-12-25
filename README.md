@@ -1,4 +1,6 @@
 
+
+```
 Data-Structure-and-Algorithm/
 │
 ├── Arrays/
@@ -31,5 +33,10 @@ Data-Structure-and-Algorithm/
 │
 ├── README.md
 └── .gitignore
+```
 
 
+
+## Purpose
+
+This repository contains Python implementations of fundamental data structures and algorithms for learning and practice.
